@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="이찬송 AI·데이터·서비스 기획 포트폴리오" />
+<title>LEECHANSONG — Social Portfolio</title>
+<link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div>
+      <div class="brand">
+        <div class="brandmark">LC</div>
+        <span>LEECHANSONG</span>
+      </div>
+
+      <div class="navlist">
+        <button class="navbtn active" data-target="top" aria-label="홈">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 11.5 12 4l9 7.5v8a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg>
+          <strong>홈</strong>
+        </button>
+      </div>
+    </div>
+    <div class="sidebar-bottom">
+      <div class="tiny">Portfolio 2026</div>
+      <button class="navbtn" data-open="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M8.5 17c1.1-2.2 2.3-3.2 3.5-3.2s2.4 1 3.5 3.2"/><circle cx="12" cy="9" r="2.4"/></svg>
+        <strong>이찬송</strong>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main" id="top">
+    <div class="container">
+      <section class="profile-shell">
+        <div class="profile">
+          <div class="avatar-ring">
+            <div class="avatar">
+              <img src="./assets/images/profile-avatar.png" alt="이찬송 프로필 사진">
+            </div>
+          </div>
+
+          <div>
+            <div class="profile-top">
+              <div class="handle">leechansong</div>
+              <div class="verified">✓</div>
+              <div class="more">···</div>
+            </div>
+
+            <div class="stats">
+              <span>게시물 <b>7</b></span>
+              <span>프로젝트 <b>3</b></span>
+            </div>
+
+            <div class="bio">
+              <div class="name">이찬송</div>
+              <div class="line scripture-line">Next Chapter를 함께 만들어갈 New Talent</div>
+              <div class="tagline">Receptive · Resilient · Reliable</div>
+            </div>
+
+            <div class="profile-actions">
+              <button class="primary" type="button" data-copy-email>채용하기</button>
+              <button class="secondary" data-contact>메시지 보내기</button>
+              <button class="icon-btn" data-open="profile">＋</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs portfolio-tabs" aria-label="포트폴리오 카테고리">
+          <button class="tab active" data-tab-open="profile">PROFILE</button>
+          <button class="tab" data-tab-open="project">PROJECT</button>
+          <button class="tab" data-tab-open="system">SYSTEM</button>
+          <button class="tab" data-tab-open="internship">AI INTERNSHIP</button>
+        </div>
+
+        <div class="gallery" id="feed-gallery" style="display:none;">
+          <button class="post" data-open="profile">
+            <div class="post-bg p1"><div class="post-art">ME</div></div>
+            <div class="card-badge">PROFILE</div>
+            <div class="post-overlay" style="color:#18213e">
+              <div class="post-kicker">WHO I AM</div>
+              <div class="post-title">기획하고, 만들고,<br>정리하는 사람</div>
+              <div class="post-desc">Profile · Experience · How I work</div>
+            </div>
+          </button>
+
+          <button class="post" data-open="project">
+            <div class="post-bg p2"><div class="post-art">✦</div></div>
+            <div class="card-badge">PROJECT</div>
+            <div class="post-overlay">
+              <div class="post-kicker">PROJECTS</div>
+              <div class="post-title">Projects across<br>AI, data and retail</div>
+              <div class="post-desc">Three selected project PDFs</div>
+            </div>
+          </button>
+
+          <button class="post" data-open="internship">
+            <div class="post-bg p4"><div class="post-art">AI</div></div>
+            <div class="card-badge">AI & TECH</div>
+            <div class="post-overlay">
+              <div class="post-kicker">AI AS A TOOL</div>
+              <div class="post-title">기술을 이해하고<br>콘텐츠에 맞게 쓰다</div>
+              <div class="post-desc">생성형 AI · AI 서비스 · 데이터</div>
+            </div>
+          </button>
+        </div>
+      </section>
+      <!-- PROFILE DETAIL -->
+      <section class="section profile-resume-section show" id="profile-section">
+        <div class="profile-resume-head">
+          <div>
+            <div class="eyebrow">PROFILE</div>
+          </div>
+          
+        </div>
+
+        <div class="profile-resume-grid">
+          <div class="resume-column">
+            <div class="resume-block">
+              <div class="resume-title">
+                <span class="resume-icon">💼</span>
+                <h3>경력</h3>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-main">동양미래대학교 정보지원실 도서관 학생 팀장</div>
+                <div class="resume-date">2023.01 – 2025.02.19</div>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-main">원클릭에이아이 인턴</div>
+                <div class="resume-date">2025.12.01 – 2026.01.09</div>
+              </div>
+            </div>
+
+            <div class="resume-block">
+              <div class="resume-title">
+                <span class="resume-icon">🌐</span>
+                <h3>대내외 활동</h3>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-main">해외 선진 AI 기술 교육 벤치마킹 연수</div>
+                <div class="resume-date">2023.01.29 – 2023.02.05</div>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-main">학사과정 반대표</div>
+                <div class="resume-date">2025.03 – 2026.02</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-column">
+            <div class="resume-block">
+              <div class="resume-title">
+                <span class="resume-icon">🎓</span>
+                <h3>학력</h3>
+              </div>
+
+              <div class="resume-item education-item">
+                <div class="resume-main">동양미래대학교 인공지능소프트웨어학과(전문학사)</div>
+                <div class="resume-date">2022.03 – 2025.02</div>
+                <div class="resume-gpa">4.02 / 4.5</div>
+              </div>
+
+              <div class="resume-item education-item">
+                <div class="resume-main">동양미래대학교 인공지능소프트웨어학과(학사)</div>
+                <div class="resume-date">2025.03 – 2026.02</div>
+                <div class="resume-gpa">3.85 / 4.5</div>
+              </div>
+            </div>
+
+            <div class="resume-block">
+              <div class="resume-title">
+                <span class="resume-icon">🏆</span>
+                <h3>수상 내역</h3>
+              </div>
+
+              <div class="resume-item award-item">
+                <div class="resume-main">인공지능 리터러시 향상과 진로탐색 경진대회 장려상</div>
+                <div class="resume-date">2022.06.07</div>
+              </div>
+
+              <div class="resume-item award-item">
+                <div class="resume-main">데이터분석 경진대회 장려상</div>
+                <div class="resume-date">2022.11.30</div>
+              </div>
+
+              <div class="resume-item award-item">
+                <div class="resume-main">스마트 DATA·AI 경진대회 우수상</div>
+                <div class="resume-date">2024.11.22</div>
+              </div>
+
+              <div class="resume-item award-item">
+                <div class="resume-main">NH농협은행장상</div>
+                <div class="resume-date">2026.02.20</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="project-view" id="project-view" aria-label="Projects">
+        <div class="project-intro">
+          <div class="eyebrow">PROJECTS</div>
+          <h2>Selected Projects</h2>
+          <p>AI, data analysis, and retail innovation</p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+<section class="section system-showcase" id="system-section">
+        <div class="system-page-head">
+          <div class="system-page-kicker">SYSTEM & OPERATION</div>
+          <h2>당연한 불편함을 낯설게 보고,<br>스스로 만들어낸 운영 시스템</h2>
+        </div>
+
+        <div class="system-project system-library">
+          <div class="system-project-top">
+            <div class="system-title-wrap">
+              <span class="system-index">01</span>
+              <div>
+                <div class="system-label">LIBRARY OPERATION</div>
+                <h3>교내 도서관 운영 시스템 구축</h3>
+                <p class="system-summary">매뉴얼 제작과 신규 교육을 통해 6개 층 도서관의 업무 공백을 없애고 운영을 효율화한 경험</p>
+              </div>
+            </div>
+            <div class="system-role-chip">교내 도서관 학생 팀장 · 팀원 20~30명 관리</div>
+          </div>
+
+          <div class="system-visual-row">
+            <button class="system-image-card image-zoom" data-image-src="./assets/images/library-manual.png" aria-label="도서관 근무 매뉴얼 이미지 크게 보기">
+              <img src="./assets/images/library-manual.png" alt="2025 동양미래대학교 도서관 근로장학생 근무 매뉴얼">
+              <span>직접 제작한 전 구역 통합 매뉴얼</span>
+            </button>
+
+            <div class="system-problem-card">
+              <div class="system-mini-label">PROBLEM</div>
+              <h4>6개 층, 20~30명의 순환 근무</h4>
+              <p>구역별 업무를 잘 모르면 인력 공백이 생기거나 일 처리가 늦어졌고, 신규 근무자가 들어올 때마다 업무를 일일이 설명해야 했습니다.</p>
+            </div>
+          </div>
+
+          <div class="system-action-grid">
+            <article class="system-action-card">
+              <span class="system-action-num">01</span>
+              <h4>전 구역 통합 매뉴얼 제작</h4>
+              <p>6개 층의 다양한 업무를 구역별·업무별로 정리해 누구나 쉽게 확인할 수 있도록 배포했습니다.</p>
+            </article>
+            <article class="system-action-card">
+              <span class="system-action-num">02</span>
+              <h4>신규 교육 직접 진행</h4>
+              <p>매뉴얼을 바탕으로 팀원들이 다른 구역의 업무도 맡을 수 있도록 신규 교육을 직접 담당했습니다.</p>
+            </article>
+            <article class="system-action-card">
+              <span class="system-action-num">03</span>
+              <h4>업데이트 가능한 인수인계</h4>
+              <p>후배들이 현장 변화에 맞춰 내용을 계속 수정할 수 있도록 편집 가능한 형태로 매뉴얼을 전달했습니다.</p>
+            </article>
+            <article class="system-action-card">
+              <span class="system-action-num">04</span>
+              <h4>도서관 운영 전반 담당</h4>
+              <p>정기 행사 스태프, 신간 도서 등록·배치, 행사 홍보 포스터 제작, 이용자 응대 등 다양한 업무도 함께 수행했습니다.</p>
+            </article>
+          </div>
+
+          <div class="system-result-strip">
+            <div class="system-result-title">RESULT</div>
+            <div class="system-result-list">
+              <div><strong>업무 공백 제로화</strong><span>인력 부재 시에도 다른 팀원이 전 구역 업무를 이어서 맡을 수 있게 됐습니다.</span></div>
+              <div><strong>신규 교육 시간 단축</strong><span>표준 매뉴얼을 기준으로 새 근무자가 업무를 익힐 수 있게 됐습니다.</span></div>
+              <div><strong>현재까지 활용 중</strong><span>작성한 매뉴얼과 인수인계 틀이 현재도 신규 근로자 교육 지침으로 사용되고 있습니다.</span></div>
+            </div>
+          </div>
+        </div>
+
+        </section>
+      <!-- AI DETAIL -->
+      <section class="section internship-section" id="internship-section">
+        <div class="internship-wrap">
+          <div class="internship-hero">
+            <div>
+              <div class="internship-kicker">AI INTERNSHIP · ONECLICK AI</div>
+              <h2 class="internship-title">
+                <span class="internship-title-line">더 많은 사람에게 닿도록</span>
+                <span class="internship-title-line">미디어를 쉽게 다듬는 기획자</span>
+              </h2>
+              <div class="internship-meta">
+                <span>UI/UX 분석</span>
+                <span>VOC 수집</span>
+                <span>웹사이트 리뉴얼</span>
+                <span>콘텐츠 마케팅</span>
+                <span>블로그 운영</span>
+              </div>
+            </div>
+            <p class="internship-intro">원클릭 에이아이 인턴으로 근무하며 웹사이트 UI/UX 분석과 리뉴얼, 홈페이지 콘텐츠 기획 및 블로그 운영 업무를 진행했습니다.</p>
+          </div>
+
+          <div class="internship-blog-block featured-blog-block">
+                  <div class="internship-blog-head featured-blog-head">
+                    <div>
+                      <span class="published-label">PUBLISHED CONTENT</span>
+                      <h4>회사 홈페이지에 남아 있는 작성 콘텐츠</h4>
+                    </div>
+                    <p>인턴 기간 동안 직접 기획·작성한 콘텐츠 3건입니다.<br>각 카드를 누르면 실제 게시물로 이동합니다.</p>
+                  </div>
+                  <div class="internship-blog-links featured-blog-links">
+                    <a class="internship-blog-link featured-blog-link" href="https://oneclickai.co.kr/blogs/69324c96bcecf630add38084" target="_blank" rel="noopener noreferrer">
+                      <span class="blog-index">01</span>
+                      <div class="blog-link-copy">
+                        <small>ONECLICK AI · BLOG</small>
+                        <strong>직접 작성한 콘텐츠 보기</strong>
+                      </div>
+                      <b class="blog-arrow">↗</b>
+                    </a>
+                    <a class="internship-blog-link featured-blog-link" href="https://oneclickai.co.kr/blogs/6948b96b3bdf1237f1fcc943" target="_blank" rel="noopener noreferrer">
+                      <span class="blog-index">02</span>
+                      <div class="blog-link-copy">
+                        <small>ONECLICK AI · BLOG</small>
+                        <strong>직접 작성한 콘텐츠 보기</strong>
+                      </div>
+                      <b class="blog-arrow">↗</b>
+                    </a>
+                    <a class="internship-blog-link featured-blog-link" href="https://oneclickai.co.kr/blogs/695b2763d7d429bd62bfa805" target="_blank" rel="noopener noreferrer">
+                      <span class="blog-index">03</span>
+                      <div class="blog-link-copy">
+                        <small>ONECLICK AI · BLOG</small>
+                        <strong>직접 작성한 콘텐츠 보기</strong>
+                      </div>
+                      <b class="blog-arrow">↗</b>
+                    </a>
+                  </div>
+                </div>
+
+          <div class="internship-work">
+            <article class="internship-project">
+              <div class="internship-project-head">
+                <div class="internship-project-num">01</div>
+                <div>
+                  <small>WEB UI / UX</small>
+                  <h3>웹사이트 UI/UX 분석 및 리뉴얼</h3>
+                </div>
+                <div class="internship-flow-label">분석 → 개선안 → 실제 반영</div>
+              </div>
+              <div class="internship-project-body">
+                <div class="internship-flow">
+                  <div class="internship-step">
+                    <span class="step-no">STEP 01</span>
+                    <strong>국내외 레퍼런스 분석</strong>
+                    <p>동종 업계 국내외 웹사이트를 벤치마킹하며 구조와 화면 구성을 비교했습니다.</p>
+                  </div>
+                  <div class="internship-step">
+                    <span class="step-no">STEP 02</span>
+                    <strong>VOC 수집·분석</strong>
+                    <p>실사용자 후기를 수집하고, 웹사이트를 사용할 때 불편하거나 개선이 필요한 지점을 정리했습니다.</p>
+                  </div>
+                  <div class="internship-step">
+                    <span class="step-no">STEP 03</span>
+                    <strong>개선안 기획 및 반영</strong>
+                    <p>수집한 자료를 바탕으로 UX/UI 개선안을 기획하고 실제 홈페이지 업데이트까지 직접 진행했습니다.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="internship-project">
+              <div class="internship-project-head">
+                <div class="internship-project-num">02</div>
+                <div>
+                  <small>CONTENT MARKETING</small>
+                  <h3>콘텐츠 마케팅 및 블로그 운영</h3>
+                </div>
+                <div class="internship-flow-label">기획 → 작성 → 비주얼 정리</div>
+              </div>
+              <div class="internship-project-body">
+                <div class="internship-content-grid">
+                  <div class="internship-content-card">
+                    <small>RENEWAL CONTENT</small>
+                    <h4>홈페이지 리뉴얼 홍보 콘텐츠</h4>
+                    <p>웹사이트 개편 소식과 주요 변경 사항을 안내하는 홍보 블로그 아티클을 작성했습니다.</p>
+                  </div>
+                  <div class="internship-content-card">
+                    <small>BRANDING CONTENT</small>
+                    <h4>기업 브랜딩 콘텐츠 3건 작성</h4>
+                    <p>기업 브랜딩과 신뢰도 강화를 위한 기획 블로그 콘텐츠를 총 3건 작성했습니다.</p>
+                  </div>
+                  <div class="internship-content-card wide">
+                    <small>VISUAL UPDATE</small>
+                    <h4>기존 블로그 콘텐츠 비주얼 정리</h4>
+                    <p>구 버전 블로그 글의 썸네일과 본문 이미지 자료를 재정비해 가독성과 브랜드 통일성을 개선했습니다.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<button class="contact-fab" data-contact>
+  <span>메시지</span>
+  <span class="dot">LC</span>
+</button>
+
+<div class="contact-panel" id="contact-panel">
+  <h3>Contact</h3>
+  <p>함께할 기회를 기다리고 있습니다.</p>
+  <a class="contact-item" href="mailto:jiae0604@naver.com">Email · jiae0604@naver.com</a>
+  <a class="contact-item" href="tel:01084803613">Phone · 010-8480-3613</a>
+</div>
+
+<script src="./js/main.js" defer></script>
+
+<div class="image-modal" id="image-modal" aria-hidden="true">
+  <button class="image-modal-close" id="image-modal-close" aria-label="이미지 닫기">×</button>
+  <img id="image-modal-img" src="" alt="확대 이미지">
+</div>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+{
+  "site": {
+    "title": "LEECHANSONG — Social Portfolio",
+    "description": "이찬송의 AI·데이터·서비스 기획 포트폴리오"
+  },
+  "profile": {
+    "handle": "leechansong",
+    "name": "이찬송",
+    "tagline": "Receptive · Resilient · Reliable",
+    "email": "jiae0604@naver.com",
+    "phone": "010-8480-3613",
+    "phoneLink": "01084803613",
+    "avatarAlt": "이찬송 프로필 사진",
+    "stats": {
+      "posts": "7",
+      "projects": "3"
+    },
+    "primaryButton": "채용하기",
+    "secondaryButton": "메시지 보내기",
+    "introLine": "Next Chapter를 함께 만들어갈 New Talent"
+  },
+  "resume": {
+    "columns": [
+      [
+        {
+          "heading": "학력사항",
+          "icon": "🎓",
+          "datePosition": "side",
+          "items": [
+            {
+              "title": "동양미래대학교(학사)",
+              "date": "2025.03 – 2026.02",
+              "detail": "인공지능소프트웨어학과 · 서울 구로구",
+              "gpa": "3.8 / 4.5"
+            },
+            {
+              "title": "동양미래대학교",
+              "date": "2022.03 – 2025.02",
+              "detail": "인공지능소프트웨어학과 · 서울 구로구",
+              "gpa": "4.02 / 4.5"
+            },
+            {
+              "title": "경인고등학교",
+              "date": "2019.03 – 2022.02",
+              "detail": "인문계 · 서울 구로구"
+            }
+          ]
+        },
+        {
+          "heading": "대내외활동",
+          "icon": "🌐",
+          "datePosition": "side",
+          "items": [
+            {
+              "title": "종합정보지원실 · 근로장학생",
+              "date": "2024.01 – 2026.02",
+              "detail": "업무 보조 · 행사 지원 · 학생 관리"
+            },
+            {
+              "title": "인공지능소프트웨어 · 반대표",
+              "date": "2025.03 – 2026.02",
+              "detail": "학생·학과 소통 · 공지 전달"
+            }
+          ]
+        },
+        {
+          "heading": "자격증",
+          "icon": "📄",
+          "datePosition": "side",
+          "items": [
+            {
+              "title": "운전면허 1종 보통",
+              "date": "2022.07.25",
+              "detail": "서울특별시경찰청"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "heading": "교육사항 / 해외연수",
+          "icon": "📚",
+          "datePosition": "side",
+          "items": [
+            {
+              "title": "초거대 AI 모델과 ChatGPT",
+              "date": "2023.06.02",
+              "detail": "인공지능소프트웨어학과"
+            },
+            {
+              "title": "Vision AI 기술 적용 사례 특강",
+              "date": "2023.06.02",
+              "detail": "인공지능소프트웨어학과"
+            },
+            {
+              "title": "해외 선진 AI 기술 교육 벤치마킹 연수",
+              "date": "2023.01.29 – 2023.02.05",
+              "detail": "동양미래대학교 AI신산업단"
+            },
+            {
+              "title": "파이썬을 위한 다양한 개발환경",
+              "date": "2022.07.12 – 2022.07.15",
+              "detail": "동양미래대학교 AI신산업단"
+            },
+            {
+              "title": "버전관리시스템 깃과 깃허브",
+              "date": "2022.05.23 – 2022.06.02",
+              "detail": "동양미래대학교 AI신산업단"
+            }
+          ]
+        },
+        {
+          "heading": "수상경력",
+          "icon": "🏆",
+          "datePosition": "side",
+          "items": [
+            {
+              "title": "NH농협은행장상",
+              "date": "2026.02",
+              "detail": "NH농협은행"
+            },
+            {
+              "title": "스마트 DATA·AI 경진대회 우수상",
+              "date": "2024.11.22",
+              "detail": "동양미래대학교"
+            },
+            {
+              "title": "데이터분석 경진대회 장려상",
+              "date": "2022.11.30",
+              "detail": "동양미래대학교 AI신산업단"
+            },
+            {
+              "title": "인공지능 리터러시 향상과 진로탐색 경진대회 장려상",
+              "date": "2022.06.07",
+              "detail": "동양미래대학교 AI신산업단"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "internship": {
+    "kicker": "AI INTERNSHIP · ONECLICK AI",
+    "headline": [
+      "기술의 이해와 활용을 돕는 경험"
+    ],
+    "tags": [
+      "UI/UX 분석",
+      "VOC 수집",
+      "웹사이트 리뉴얼",
+      "콘텐츠 마케팅",
+      "블로그 운영"
+    ],
+    "intro": "원클릭 에이아이 인턴으로 근무하며 웹사이트 UI/UX 분석과 리뉴얼, 홈페이지 콘텐츠 기획 및 블로그 운영 업무를 진행했습니다."
+  },
+  "projects": [
+    {
+      "title": "BizDistrict AI",
+      "category": "AI · BI · 상권 분석",
+      "summary": "지역 상권의 매출 통계와 트렌드·뉴스를 함께 분석해, 예비 창업자와 투자자가 시장을 이해하도록 돕는 AI 기반 상권 분석 서비스 기획 프로젝트입니다.",
+      "tags": [
+        "생성형 AI",
+        "상권 분석",
+        "BI",
+        "공공데이터"
+      ],
+      "cover": "./assets/images/project-bizdistrict.png",
+      "file": "./assets/documents/bizdistrict-ai-market-analysis.pdf",
+      "fileLabel": "BizDistrict 상권 분석 AI 프로젝트 PDF"
+    },
+    {
+      "title": "종량제 봉투 가격과 폐기물 발생량의 관계",
+      "category": "DATA · 공공데이터 분석",
+      "summary": "전국 종량제 봉투 가격 자료와 1인당 폐기물 발생량 데이터를 바탕으로 두 지표의 관계를 살펴본 데이터 분석 프로젝트입니다.",
+      "tags": [
+        "공공데이터",
+        "데이터 분석",
+        "환경"
+      ],
+      "cover": "./assets/images/project-waste.png",
+      "file": "./assets/documents/pay-as-you-throw-bag-price-and-waste.pdf",
+      "fileLabel": "종량제 봉투 가격과 폐기물 발생량 분석 PDF"
+    },
+    {
+      "title": "AI를 활용한 유통업 혁신",
+      "category": "AI · RETAIL · 비전 AI",
+      "summary": "홈플러스의 AI 진열대 모니터링과 마켓컬리의 컴퓨터 비전 기반 신선도 판별 시스템을 제안한 유통업 혁신 프로젝트입니다.",
+      "tags": [
+        "홈플러스",
+        "마켓컬리",
+        "컴퓨터 비전",
+        "운영 효율화"
+      ],
+      "cover": "./assets/images/project-retail.png",
+      "file": "./assets/documents/ai-retail-innovation-homeplus-kurly.pdf",
+      "fileLabel": "AI를 활용한 유통업 혁신 프로젝트 PDF"
+    }
+  ],
+  "contact": {
+    "heading": "Contact",
+    "intro": "함께할 기회를 기다리고 있습니다."
+  }
+}
